@@ -5,6 +5,7 @@
 // the whole app against a fake NAS in HTTPS.
 // -----------------------------------------------------------------------------
 
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createFakeGladys } from '@gladysassistant/integration-sdk/testing';
@@ -14,6 +15,8 @@ import { createMemoryStore } from '../src/store.js';
 import { messageBody } from '../src/synology.js';
 import { blackhole, certs, httpServer, httpsServer, impostorServer, reply } from './kit/index.mjs';
 import { within } from './helpers/app.js';
+
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 
 const PATH = '/webapi/entry.cgi?api=SYNO.Chat.External&method=incoming&version=2&token=%22tok%22';
 const target = (port, scheme = 'https') => ({ scheme, host: '127.0.0.1', port, path: PATH });
@@ -59,7 +62,10 @@ test('accepted: the form is posted, the answer read', async (t) => {
   const [request] = srv.requests;
   assert.equal(request.url, PATH);
   assert.match(request.headers['content-type'], /^application\/x-www-form-urlencoded/);
-  assert.match(request.headers['user-agent'], /^gladys-synology-chat\/0\.1\.0 /);
+  assert.match(
+    request.headers['user-agent'],
+    new RegExp(`^gladys-synology-chat/${pkg.version.replaceAll('.', '\\.')} `),
+  );
   assert.deepEqual(JSON.parse(new URLSearchParams(request.body).get('payload')), { text: 'hello' });
 });
 
