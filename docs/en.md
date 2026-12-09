@@ -1,6 +1,6 @@
 # Synology Chat for Gladys Assistant
 
-Unofficial external integration, not affiliated with Synology. It does two things:
+Unofficial external integration. Synology, Synology Chat and their logos are trademarks of Synology Inc. This integration is unofficial, is not affiliated with Synology Inc. and is not endorsed or sponsored by it. It does two things:
 
 - **Gladys → chat**: your scenes post a message in a Synology Chat channel, through an _incoming webhook_ of the
   NAS;

@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: Synology, Synology Chat and their logos are trademarks of Synology Inc. (no logo on the cover: its terms require written permission)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

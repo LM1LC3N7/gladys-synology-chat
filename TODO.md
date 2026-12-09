@@ -73,6 +73,7 @@ to date at the end of every milestone.
 - **Mutants** (`scripts/mutants.json`): every one killed. The pause check at
   enqueue (`send`) has no mutant: the same check runs in `pump` before every
   request (an equivalent mutant), kept for an immediate answer.
+- Official logo (rule of Louis 2026-12-05): forbidden. https://www.synology.com/en-global/company/legal/terms_conditions section 5: marks and logos may not be used without prior written permission of Synology. Owner read there: Synology Inc. Mention only.
 
 ## Next patch
 

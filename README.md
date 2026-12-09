@@ -4,7 +4,7 @@ A [Gladys Assistant](https://gladysassistant.com) external integration for Synol
 messages in a channel (incoming webhook of the NAS), and a message typed in the chat (outgoing webhook, slash
 command or bot) starts a scene, through the Gladys Plus webhooks.
 
-Unofficial, not affiliated with Synology. Written after the official help "Using Integration in Synology
+Synology, Synology Chat and their logos are trademarks of Synology Inc. This integration is unofficial, is not affiliated with Synology Inc. and is not endorsed or sponsored by it. Written after the official help "Using Integration in Synology
 Chat"; **never tested with a real NAS yet**.
 
 - User guide: [English](docs/en.md), [français](docs/fr.md).

@@ -1,6 +1,6 @@
 # Synology Chat pour Gladys Assistant
 
-Intégration externe non officielle, sans lien avec Synology. Elle fait deux choses :
+Intégration externe non officielle. Synology, Synology Chat et leurs logos sont des marques de Synology Inc. Cette intégration est non officielle, sans lien avec Synology Inc. ni approuvée par elle. Elle fait deux choses :
 
 - **Gladys → chat** : vos scènes publient un message dans un canal de Synology Chat, par un _webhook entrant_
   du NAS ;
